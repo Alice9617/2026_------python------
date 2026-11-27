@@ -33,4 +33,8 @@ for food in reversed(foods):       #reversed(配列)を用いると配列の要�
     print(food)                   
     
 
-
+#for文練習問題：九九表を作れ
+for a in range(1,10):
+    for b in range(1,10):
+        print(f"{a*b:3}",end="") #end=""はprint()で表示した後に何を出力するか指定する引数
+        
